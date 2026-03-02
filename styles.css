@@ -1,0 +1,156 @@
+/* ============================= */
+/* GLOBAL RESET */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ============================= */
+/* COLORFUL GRADIENT BACKGROUND */
+/* ============================= */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.header img {
+    width: 70px;
+    height: 70px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* HOME SECTION */
+/* ============================= */
+
+.home-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 120px;
+    flex-wrap: wrap;
+}
+
+/* ============================= */
+/* CARD DESIGN */
+/* ============================= */
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 600px;
+    max-width: 90%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    text-align: center;
+    margin: 20px auto;
+}
+
+.title {
+    color: #d32f2f;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+
+button {
+    padding: 10px 18px;
+    border: none;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* ============================= */
+/* CONTENT AREA */
+/* ============================= */
+
+#content {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* ============================= */
+/* TABLE STYLING */
+/* ============================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+th {
+    background: #1e3c72;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #f2f6ff;
+}
+
+tr:hover {
+    background: #dbe6ff;
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+
+input, select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 70%;
+}
+
+/* ============================= */
+/* HEADINGS */
+/* ============================= */
+
+h2, h3 {
+    color: #d32f2f;
+    margin-top: 20px;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Event Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="data.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <img src="logo.jpg" alt="College Logo">
+        <h1>KSRM COLLEGE OF ENGINEERING</h1>
+    </div>
+
+    <!-- Home Section -->
+    <div class="home-container" id="homeContainer">
+
+        <!-- Main Box -->
+        <div class="card main-box">
+            <h2 class="title">Student Event Analyzer</h2>
+            <label>Select Academic Year</label><br><br>
+            <select id="yearSelect">
+                <option value="">-- Choose Year --</option>
+                <option value="2024-2025">2024–2025</option>
+            </select>
+        </div>
+
+        <!-- Admin Box -->
+        <div class="card admin-box">
+            <h3>Admin Login (ID: admin123)</h3>
+            <input type="text" id="adminInput" placeholder="Enter Admin ID">
+            <br><br>
+            <button onclick="adminLogin()">Login</button>
+        </div>
+
+    </div>
+
+    <!-- Dynamic Content -->
+    <div id="content"></div>
+
+</body>
+</html>
